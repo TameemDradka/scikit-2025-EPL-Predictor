@@ -22,7 +22,7 @@ Usage
 -----
 Place the season CSVs alongside this script or update the paths below, then:
 
-    python pl_2025_26_prediction.py
+    python 2025_2026_prediction.py
 
 Dependencies: pandas, numpy, scikit-learn
 """
